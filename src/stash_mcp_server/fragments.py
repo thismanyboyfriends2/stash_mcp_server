@@ -36,7 +36,7 @@ tags { name }
 STUDIO_FRAGMENT: Final[str] = """
 id
 name
-url
+urls
 details
 rating100
 favorite

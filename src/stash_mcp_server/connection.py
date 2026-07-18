@@ -60,11 +60,12 @@ class StashConnection:
                 )
 
                 parsed = urlparse(STASH_ENDPOINT)
+                scheme = parsed.scheme or "http"
+                default_port = 443 if scheme == "https" else 80
                 self._stash_interface = StashInterface({
-                    "scheme": parsed.scheme or "http",
+                    "scheme": scheme,
                     "host": parsed.hostname or "localhost",
-                    "port": parsed.port or 9999,
-                    "logger": None,
+                    "port": parsed.port or default_port,
                     "apikey": STASH_API_KEY,
                 })
 

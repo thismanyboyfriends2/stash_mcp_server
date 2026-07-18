@@ -10,7 +10,7 @@ requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.11.3",
     "python-dotenv>=1.1.1",
-    "stashapi>=0.1.0",
+    "stashapp-tools>=0.2.59",
 ]
 
 [dependency-groups]
@@ -145,6 +145,10 @@ warn_return_any = false
 warn_unused_configs = true
 disallow_untyped_defs = true
 disable_error_code = ["method-assign", "arg-type"]
+
+[[tool.mypy.overrides]]
+module = "stashapi.*"
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
