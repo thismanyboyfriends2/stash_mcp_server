@@ -1300,7 +1300,7 @@ class TestListAllStudios:
                 "id": "1",
                 "name": "Studio 1",
                 "scene_count": 10,
-                "url": "http://example.com",
+                "urls": ["http://example.com"],
                 "rating100": 85,
             },
             {
@@ -1451,7 +1451,7 @@ class TestGetStudioInfo:
             "id": "1",
             "name": "Test Studio",
             "scene_count": 10,
-            "url": "http://example.com",
+            "urls": ["http://example.com"],
             "rating100": 85,
             "favorite": True,
             "details": "A test studio",

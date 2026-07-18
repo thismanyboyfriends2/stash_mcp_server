@@ -482,9 +482,9 @@ def register_resources(mcp: FastMCP) -> None:
                     "scene_count": studio.get("scene_count", 0),
                 }
 
-                url = studio.get("url")
-                if url:
-                    studio_data["url"] = url
+                urls = studio.get("urls")
+                if urls:
+                    studio_data["urls"] = urls
 
                 rating = studio.get("rating100")
                 if rating:
@@ -552,9 +552,9 @@ def register_resources(mcp: FastMCP) -> None:
                 "favorite": studio.get("favorite", False),
             }
 
-            url = studio.get("url")
-            if url:
-                studio_info["url"] = url
+            urls = studio.get("urls")
+            if urls:
+                studio_info["urls"] = urls
 
             details = studio.get("details")
             if details:
